@@ -1,0 +1,23 @@
+{
+  "app_name": "PC Issue Diagnostic Tool",
+  "version": "1.0.0",
+  "monitoring": {
+    "interval_seconds": 10,
+    "network_check_url": "https://www.google.com",
+    "network_timeout_seconds": 5,
+    "cpu_threshold_percent": 90,
+    "ram_threshold_percent": 90,
+    "disk_threshold_percent": 95,
+    "latency_threshold_ms": 300
+  },
+  "notifications": {
+    "enabled": true,
+    "show_fix_details": true,
+    "auto_dismiss_seconds": 8
+  },
+  "log": {
+    "path": "logs/diagnostic.log",
+    "max_bytes": 5242880,
+    "backup_count": 3
+  }
+}
